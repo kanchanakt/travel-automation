@@ -1,0 +1,6 @@
+# Eclipse and Maven ignore rules
+.classpath
+.project
+.settings/
+target/
+test-output
